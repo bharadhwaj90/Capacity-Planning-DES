@@ -1,0 +1,4 @@
+streamlit>=1.40
+simpy>=4.1
+pandas>=2.0
+matplotlib>=3.8
